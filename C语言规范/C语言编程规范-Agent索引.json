@@ -1,0 +1,1154 @@
+﻿{
+    "schema_version":  "2.0",
+    "title":  "C语言编程规范（Agent 索引）",
+    "language":  "zh-CN",
+    "spec_file":  "C语言编程规范-Agent版.md",
+    "source_status":  "complete-paraphrase-of-linked-pages",
+    "generated_at":  "2026-07-29",
+    "sources":  [
+                    "https://zhuanlan.zhihu.com/p/346160926",
+                    "https://zhuanlan.zhihu.com/p/346689923"
+                ],
+    "verified_body_sections":  [
+                                   0,
+                                   1,
+                                   2,
+                                   3,
+                                   4,
+                                   5,
+                                   6,
+                                   7,
+                                   8,
+                                   9,
+                                   10,
+                                   11,
+                                   12,
+                                   13,
+                                   14,
+                                   15,
+                                   16
+                               ],
+    "source_toc_only_sections":  [
+
+                                 ],
+    "severity_semantics":  {
+                               "P":  "原则：必须坚持的指导思想",
+                               "R":  "规则：强制约束",
+                               "A":  "建议：必须评估，无充分理由应遵守"
+                           },
+    "rule_count":  139,
+    "rules":  [
+                  {
+                      "id":  "P1.1",
+                      "level":  "principle",
+                      "chapter":  1,
+                      "number":  1,
+                      "title":  "头文件放接口声明，不放实现",
+                      "markdown_heading":  "### [P1.1] 头文件放接口声明，不放实现"
+                  },
+                  {
+                      "id":  "P1.2",
+                      "level":  "principle",
+                      "chapter":  1,
+                      "number":  2,
+                      "title":  "头文件职责单一",
+                      "markdown_heading":  "### [P1.2] 头文件职责单一"
+                  },
+                  {
+                      "id":  "P1.3",
+                      "level":  "principle",
+                      "chapter":  1,
+                      "number":  3,
+                      "title":  "头文件向稳定方向包含",
+                      "markdown_heading":  "### [P1.3] 头文件向稳定方向包含"
+                  },
+                  {
+                      "id":  "R1.1",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  1,
+                      "title":  "有外部接口的 `.c` 使用同名 `.h`",
+                      "markdown_heading":  "### [R1.1] 有外部接口的 `.c` 使用同名 `.h`"
+                  },
+                  {
+                      "id":  "R1.2",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  2,
+                      "title":  "禁止头文件循环依赖",
+                      "markdown_heading":  "### [R1.2] 禁止头文件循环依赖"
+                  },
+                  {
+                      "id":  "R1.3",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  3,
+                      "title":  "禁止包含未使用的头文件",
+                      "markdown_heading":  "### [R1.3] 禁止包含未使用的头文件"
+                  },
+                  {
+                      "id":  "R1.4",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  4,
+                      "title":  "头文件必须自包含",
+                      "markdown_heading":  "### [R1.4] 头文件必须自包含"
+                  },
+                  {
+                      "id":  "R1.5",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  5,
+                      "title":  "所有头文件使用唯一 include guard",
+                      "markdown_heading":  "### [R1.5] 所有头文件使用唯一 include guard"
+                  },
+                  {
+                      "id":  "R1.6",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  6,
+                      "title":  "禁止在头文件中定义变量",
+                      "markdown_heading":  "### [R1.6] 禁止在头文件中定义变量"
+                  },
+                  {
+                      "id":  "R1.7",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  7,
+                      "title":  "通过头文件使用其他源文件的接口",
+                      "markdown_heading":  "### [R1.7] 通过头文件使用其他源文件的接口"
+                  },
+                  {
+                      "id":  "R1.8",
+                      "level":  "rule",
+                      "chapter":  1,
+                      "number":  8,
+                      "title":  "禁止在 `extern \"C\"` 中包含头文件",
+                      "markdown_heading":  "### [R1.8] 禁止在 `extern \"C\"` 中包含头文件"
+                  },
+                  {
+                      "id":  "A1.1",
+                      "level":  "advice",
+                      "chapter":  1,
+                      "number":  1,
+                      "title":  "模块目录和模块级头文件",
+                      "markdown_heading":  "### [A1.1] 模块目录和模块级头文件"
+                  },
+                  {
+                      "id":  "A1.2",
+                      "level":  "advice",
+                      "chapter":  1,
+                      "number":  2,
+                      "title":  "子模块提供同名公共头文件",
+                      "markdown_heading":  "### [A1.2] 子模块提供同名公共头文件"
+                  },
+                  {
+                      "id":  "A1.3",
+                      "level":  "advice",
+                      "chapter":  1,
+                      "number":  3,
+                      "title":  "头文件使用惯用 `.h` 扩展名",
+                      "markdown_heading":  "### [A1.3] 头文件使用惯用 `.h` 扩展名"
+                  },
+                  {
+                      "id":  "A1.4",
+                      "level":  "advice",
+                      "chapter":  1,
+                      "number":  4,
+                      "title":  "同一产品统一 include 排列方式",
+                      "markdown_heading":  "### [A1.4] 同一产品统一 include 排列方式"
+                  },
+                  {
+                      "id":  "P2.1",
+                      "level":  "principle",
+                      "chapter":  2,
+                      "number":  1,
+                      "title":  "一个函数只完成一件功能",
+                      "markdown_heading":  "### [P2.1] 一个函数只完成一件功能"
+                  },
+                  {
+                      "id":  "P2.2",
+                      "level":  "principle",
+                      "chapter":  2,
+                      "number":  2,
+                      "title":  "重复代码尽可能提炼为函数",
+                      "markdown_heading":  "### [P2.2] 重复代码尽可能提炼为函数"
+                  },
+                  {
+                      "id":  "R2.1",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  1,
+                      "title":  "新增函数 NBNC 不超过 50 行",
+                      "markdown_heading":  "### [R2.1] 新增函数 NBNC 不超过 50 行"
+                  },
+                  {
+                      "id":  "R2.2",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  2,
+                      "title":  "新增函数代码块嵌套不超过 4 层",
+                      "markdown_heading":  "### [R2.2] 新增函数代码块嵌套不超过 4 层"
+                  },
+                  {
+                      "id":  "R2.3",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  3,
+                      "title":  "可重入函数避免共享变量",
+                      "markdown_heading":  "### [R2.3] 可重入函数避免共享变量"
+                  },
+                  {
+                      "id":  "R2.4",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  4,
+                      "title":  "统一参数合法性检查责任",
+                      "markdown_heading":  "### [R2.4] 统一参数合法性检查责任"
+                  },
+                  {
+                      "id":  "R2.5",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  5,
+                      "title":  "全面处理函数错误返回",
+                      "markdown_heading":  "### [R2.5] 全面处理函数错误返回"
+                  },
+                  {
+                      "id":  "R2.6",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  6,
+                      "title":  "设计高扇入、合理扇出的函数",
+                      "markdown_heading":  "### [R2.6] 设计高扇入、合理扇出的函数"
+                  },
+                  {
+                      "id":  "R2.7",
+                      "level":  "rule",
+                      "chapter":  2,
+                      "number":  7,
+                      "title":  "及时清除废弃代码",
+                      "markdown_heading":  "### [R2.7] 及时清除废弃代码"
+                  },
+                  {
+                      "id":  "A2.1",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  1,
+                      "title":  "不变参数使用 `const`",
+                      "markdown_heading":  "### [A2.1] 不变参数使用 `const`"
+                  },
+                  {
+                      "id":  "A2.2",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  2,
+                      "title":  "避免全局变量、静态局部变量和 I/O",
+                      "markdown_heading":  "### [A2.2] 避免全局变量、静态局部变量和 I/O"
+                  },
+                  {
+                      "id":  "A2.3",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  3,
+                      "title":  "检查所有非参数输入",
+                      "markdown_heading":  "### [A2.3] 检查所有非参数输入"
+                  },
+                  {
+                      "id":  "A2.4",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  4,
+                      "title":  "函数参数不超过 5 个",
+                      "markdown_heading":  "### [A2.4] 函数参数不超过 5 个"
+                  },
+                  {
+                      "id":  "A2.5",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  5,
+                      "title":  "除打印类函数外不使用可变参数",
+                      "markdown_heading":  "### [A2.5] 除打印类函数外不使用可变参数"
+                  },
+                  {
+                      "id":  "A2.6",
+                      "level":  "advice",
+                      "chapter":  2,
+                      "number":  6,
+                      "title":  "文件内部函数使用 `static`",
+                      "markdown_heading":  "### [A2.6] 文件内部函数使用 `static`"
+                  },
+                  {
+                      "id":  "P3.1",
+                      "level":  "principle",
+                      "chapter":  3,
+                      "number":  1,
+                      "title":  "名称清晰、含义明确",
+                      "markdown_heading":  "### [P3.1] 名称清晰、含义明确"
+                  },
+                  {
+                      "id":  "P3.2",
+                      "level":  "principle",
+                      "chapter":  3,
+                      "number":  2,
+                      "title":  "仅使用通用或已统一说明的缩写",
+                      "markdown_heading":  "### [P3.2] 仅使用通用或已统一说明的缩写"
+                  },
+                  {
+                      "id":  "R3.1",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  1,
+                      "title":  "产品或项目内统一命名风格",
+                      "markdown_heading":  "### [R3.1] 产品或项目内统一命名风格"
+                  },
+                  {
+                      "id":  "A3.1",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  1,
+                      "title":  "相反语义使用正确的反义词组",
+                      "markdown_heading":  "### [A3.1] 相反语义使用正确的反义词组"
+                  },
+                  {
+                      "id":  "A3.2",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  2,
+                      "title":  "避免无语义的数字编号",
+                      "markdown_heading":  "### [A3.2] 避免无语义的数字编号"
+                  },
+                  {
+                      "id":  "A3.3",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  3,
+                      "title":  "标识符不添加组织性前缀",
+                      "markdown_heading":  "### [A3.3] 标识符不添加组织性前缀"
+                  },
+                  {
+                      "id":  "A3.4",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  4,
+                      "title":  "适配代码沿用平台或驱动风格",
+                      "markdown_heading":  "### [A3.4] 适配代码沿用平台或驱动风格"
+                  },
+                  {
+                      "id":  "A3.5",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  5,
+                      "title":  "局部重构沿用原代码命名风格",
+                      "markdown_heading":  "### [A3.5] 局部重构沿用原代码命名风格"
+                  },
+                  {
+                      "id":  "A3.6",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  6,
+                      "title":  "文件名统一使用小写",
+                      "markdown_heading":  "### [A3.6] 文件名统一使用小写"
+                  },
+                  {
+                      "id":  "R3.2",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  2,
+                      "title":  "全局变量增加 `g_` 前缀",
+                      "markdown_heading":  "### [R3.2] 全局变量增加 `g_` 前缀"
+                  },
+                  {
+                      "id":  "R3.3",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  3,
+                      "title":  "静态变量增加 `s_` 前缀",
+                      "markdown_heading":  "### [R3.3] 静态变量增加 `s_` 前缀"
+                  },
+                  {
+                      "id":  "R3.4",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  4,
+                      "title":  "禁止单字符变量名",
+                      "markdown_heading":  "### [R3.4] 禁止单字符变量名"
+                  },
+                  {
+                      "id":  "A3.7",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  7,
+                      "title":  "不使用匈牙利命名法",
+                      "markdown_heading":  "### [A3.7] 不使用匈牙利命名法"
+                  },
+                  {
+                      "id":  "A3.8",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  8,
+                      "title":  "变量使用名词或“形容词 + 名词”命名",
+                      "markdown_heading":  "### [A3.8] 变量使用名词或“形容词 + 名词”命名"
+                  },
+                  {
+                      "id":  "A3.9",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  9,
+                      "title":  "函数使用动词或“动词 + 名词”命名",
+                      "markdown_heading":  "### [A3.9] 函数使用动词或“动词 + 名词”命名"
+                  },
+                  {
+                      "id":  "A3.10",
+                      "level":  "advice",
+                      "chapter":  3,
+                      "number":  10,
+                      "title":  "函数指针按函数规则命名",
+                      "markdown_heading":  "### [A3.10] 函数指针按函数规则命名"
+                  },
+                  {
+                      "id":  "R3.5",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  5,
+                      "title":  "常量和枚举采用全大写下划线命名",
+                      "markdown_heading":  "### [R3.5] 常量和枚举采用全大写下划线命名"
+                  },
+                  {
+                      "id":  "R3.6",
+                      "level":  "rule",
+                      "chapter":  3,
+                      "number":  6,
+                      "title":  "普通宏不得以下划线开头或结尾",
+                      "markdown_heading":  "### [R3.6] 普通宏不得以下划线开头或结尾"
+                  },
+                  {
+                      "id":  "P4.1",
+                      "level":  "principle",
+                      "chapter":  4,
+                      "number":  1,
+                      "title":  "一个变量只承担一种功能",
+                      "markdown_heading":  "### [P4.1] 一个变量只承担一种功能"
+                  },
+                  {
+                      "id":  "P4.2",
+                      "level":  "principle",
+                      "chapter":  4,
+                      "number":  2,
+                      "title":  "数据结构职责单一",
+                      "markdown_heading":  "### [P4.2] 数据结构职责单一"
+                  },
+                  {
+                      "id":  "P4.3",
+                      "level":  "principle",
+                      "chapter":  4,
+                      "number":  3,
+                      "title":  "不用或少用全局变量",
+                      "markdown_heading":  "### [P4.3] 不用或少用全局变量"
+                  },
+                  {
+                      "id":  "R4.1",
+                      "level":  "rule",
+                      "chapter":  4,
+                      "number":  1,
+                      "title":  "防止局部变量与全局变量同名",
+                      "markdown_heading":  "### [R4.1] 防止局部变量与全局变量同名"
+                  },
+                  {
+                      "id":  "R4.2",
+                      "level":  "rule",
+                      "chapter":  4,
+                      "number":  2,
+                      "title":  "通信结构必须处理字节序",
+                      "markdown_heading":  "### [R4.2] 通信结构必须处理字节序"
+                  },
+                  {
+                      "id":  "R4.3",
+                      "level":  "rule",
+                      "chapter":  4,
+                      "number":  3,
+                      "title":  "禁止使用未初始化变量作为右值",
+                      "markdown_heading":  "### [R4.3] 禁止使用未初始化变量作为右值"
+                  },
+                  {
+                      "id":  "A4.1",
+                      "level":  "advice",
+                      "chapter":  4,
+                      "number":  1,
+                      "title":  "全局变量只允许一个写入所有者",
+                      "markdown_heading":  "### [A4.1] 全局变量只允许一个写入所有者"
+                  },
+                  {
+                      "id":  "A4.2",
+                      "level":  "advice",
+                      "chapter":  4,
+                      "number":  2,
+                      "title":  "通过 API 访问模块数据",
+                      "markdown_heading":  "### [A4.2] 通过 API 访问模块数据"
+                  },
+                  {
+                      "id":  "A4.3",
+                      "level":  "advice",
+                      "chapter":  4,
+                      "number":  3,
+                      "title":  "在首次使用前就近初始化",
+                      "markdown_heading":  "### [A4.3] 在首次使用前就近初始化"
+                  },
+                  {
+                      "id":  "A4.4",
+                      "level":  "advice",
+                      "chapter":  4,
+                      "number":  4,
+                      "title":  "明确全局变量初始化顺序",
+                      "markdown_heading":  "### [A4.4] 明确全局变量初始化顺序"
+                  },
+                  {
+                      "id":  "A4.5",
+                      "level":  "advice",
+                      "chapter":  4,
+                      "number":  5,
+                      "title":  "减少不必要的隐式和强制类型转换",
+                      "markdown_heading":  "### [A4.5] 减少不必要的隐式和强制类型转换"
+                  },
+                  {
+                      "id":  "R5.1",
+                      "level":  "rule",
+                      "chapter":  5,
+                      "number":  1,
+                      "title":  "宏表达式使用完备括号",
+                      "markdown_heading":  "### [R5.1] 宏表达式使用完备括号"
+                  },
+                  {
+                      "id":  "R5.2",
+                      "level":  "rule",
+                      "chapter":  5,
+                      "number":  2,
+                      "title":  "多语句宏使用 `do { ... } while (0)`",
+                      "markdown_heading":  "### [R5.2] 多语句宏使用 `do { ... } while (0)`"
+                  },
+                  {
+                      "id":  "R5.3",
+                      "level":  "rule",
+                      "chapter":  5,
+                      "number":  3,
+                      "title":  "宏实参不得产生状态变化",
+                      "markdown_heading":  "### [R5.3] 宏实参不得产生状态变化"
+                  },
+                  {
+                      "id":  "R5.4",
+                      "level":  "rule",
+                      "chapter":  5,
+                      "number":  4,
+                      "title":  "禁止魔鬼数字",
+                      "markdown_heading":  "### [R5.4] 禁止魔鬼数字"
+                  },
+                  {
+                      "id":  "A5.1",
+                      "level":  "advice",
+                      "chapter":  5,
+                      "number":  1,
+                      "title":  "优先使用函数而非宏",
+                      "markdown_heading":  "### [A5.1] 优先使用函数而非宏"
+                  },
+                  {
+                      "id":  "A5.2",
+                      "level":  "advice",
+                      "chapter":  5,
+                      "number":  2,
+                      "title":  "常量优先使用 `const`",
+                      "markdown_heading":  "### [A5.2] 常量优先使用 `const`"
+                  },
+                  {
+                      "id":  "A5.3",
+                      "level":  "advice",
+                      "chapter":  5,
+                      "number":  3,
+                      "title":  "宏内避免改变控制流",
+                      "markdown_heading":  "### [A5.3] 宏内避免改变控制流"
+                  },
+                  {
+                      "id":  "P6.1",
+                      "level":  "principle",
+                      "chapter":  6,
+                      "number":  1,
+                      "title":  "代码质量属性优先",
+                      "markdown_heading":  "### [P6.1] 代码质量属性优先"
+                  },
+                  {
+                      "id":  "P6.2",
+                      "level":  "principle",
+                      "chapter":  6,
+                      "number":  2,
+                      "title":  "警惕易混淆和易误用操作符",
+                      "markdown_heading":  "### [P6.2] 警惕易混淆和易误用操作符"
+                  },
+                  {
+                      "id":  "P6.3",
+                      "level":  "principle",
+                      "chapter":  6,
+                      "number":  3,
+                      "title":  "理解目标编译系统的内存分配",
+                      "markdown_heading":  "### [P6.3] 理解目标编译系统的内存分配"
+                  },
+                  {
+                      "id":  "P6.4",
+                      "level":  "principle",
+                      "chapter":  6,
+                      "number":  4,
+                      "title":  "同时关注接口与实现约束",
+                      "markdown_heading":  "### [P6.4] 同时关注接口与实现约束"
+                  },
+                  {
+                      "id":  "R6.1",
+                      "level":  "rule",
+                      "chapter":  6,
+                      "number":  1,
+                      "title":  "禁止内存操作越界",
+                      "markdown_heading":  "### [R6.1] 禁止内存操作越界"
+                  },
+                  {
+                      "id":  "R6.2",
+                      "level":  "rule",
+                      "chapter":  6,
+                      "number":  2,
+                      "title":  "禁止内存和资源泄漏",
+                      "markdown_heading":  "### [R6.2] 禁止内存和资源泄漏"
+                  },
+                  {
+                      "id":  "R6.3",
+                      "level":  "rule",
+                      "chapter":  6,
+                      "number":  3,
+                      "title":  "禁止引用已释放或已失效的内存",
+                      "markdown_heading":  "### [R6.3] 禁止引用已释放或已失效的内存"
+                  },
+                  {
+                      "id":  "R6.4",
+                      "level":  "rule",
+                      "chapter":  6,
+                      "number":  4,
+                      "title":  "防止差一错误",
+                      "markdown_heading":  "### [R6.4] 防止差一错误"
+                  },
+                  {
+                      "id":  "R6.5",
+                      "level":  "rule",
+                      "chapter":  6,
+                      "number":  5,
+                      "title":  "条件分支必须有兜底",
+                      "markdown_heading":  "### [R6.5] 条件分支必须有兜底"
+                  },
+                  {
+                      "id":  "A6.1",
+                      "level":  "advice",
+                      "chapter":  6,
+                      "number":  1,
+                      "title":  "函数内分配的资源在退出前释放",
+                      "markdown_heading":  "### [A6.1] 函数内分配的资源在退出前释放"
+                  },
+                  {
+                      "id":  "A6.2",
+                      "level":  "advice",
+                      "chapter":  6,
+                      "number":  2,
+                      "title":  "`if` 尽量包含 `else`",
+                      "markdown_heading":  "### [A6.2] `if` 尽量包含 `else`"
+                  },
+                  {
+                      "id":  "A6.3",
+                      "level":  "advice",
+                      "chapter":  6,
+                      "number":  3,
+                      "title":  "不滥用 `goto`",
+                      "markdown_heading":  "### [A6.3] 不滥用 `goto`"
+                  },
+                  {
+                      "id":  "A6.4",
+                      "level":  "advice",
+                      "chapter":  6,
+                      "number":  4,
+                      "title":  "检查表达式上溢和下溢",
+                      "markdown_heading":  "### [A6.4] 检查表达式上溢和下溢"
+                  },
+                  {
+                      "id":  "P7.1",
+                      "level":  "principle",
+                      "chapter":  7,
+                      "number":  1,
+                      "title":  "正确和可维护优先于性能",
+                      "markdown_heading":  "### [P7.1] 正确和可维护优先于性能"
+                  },
+                  {
+                      "id":  "P7.2",
+                      "level":  "principle",
+                      "chapter":  7,
+                      "number":  2,
+                      "title":  "优先优化数据结构和算法",
+                      "markdown_heading":  "### [P7.2] 优先优化数据结构和算法"
+                  },
+                  {
+                      "id":  "A7.1",
+                      "level":  "advice",
+                      "chapter":  7,
+                      "number":  1,
+                      "title":  "循环不变量移到循环外",
+                      "markdown_heading":  "### [A7.1] 循环不变量移到循环外"
+                  },
+                  {
+                      "id":  "A7.2",
+                      "level":  "advice",
+                      "chapter":  7,
+                      "number":  2,
+                      "title":  "多维大数组按连续内存顺序访问",
+                      "markdown_heading":  "### [A7.2] 多维大数组按连续内存顺序访问"
+                  },
+                  {
+                      "id":  "A7.3",
+                      "level":  "advice",
+                      "chapter":  7,
+                      "number":  3,
+                      "title":  "高频资源使用资源池",
+                      "markdown_heading":  "### [A7.3] 高频资源使用资源池"
+                  },
+                  {
+                      "id":  "A7.4",
+                      "level":  "advice",
+                      "chapter":  7,
+                      "number":  4,
+                      "title":  "高频小函数可考虑 `inline`",
+                      "markdown_heading":  "### [A7.4] 高频小函数可考虑 `inline`"
+                  },
+                  {
+                      "id":  "P8.1",
+                      "level":  "principle",
+                      "chapter":  8,
+                      "number":  1,
+                      "title":  "优秀代码应能自解释",
+                      "markdown_heading":  "### [P8.1] 优秀代码应能自解释"
+                  },
+                  {
+                      "id":  "P8.2",
+                      "level":  "principle",
+                      "chapter":  8,
+                      "number":  2,
+                      "title":  "注释必须准确且无歧义",
+                      "markdown_heading":  "### [P8.2] 注释必须准确且无歧义"
+                  },
+                  {
+                      "id":  "P8.3",
+                      "level":  "principle",
+                      "chapter":  8,
+                      "number":  3,
+                      "title":  "注释解释意图和原因，不复述代码",
+                      "markdown_heading":  "### [P8.3] 注释解释意图和原因，不复述代码"
+                  },
+                  {
+                      "id":  "R8.1",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  1,
+                      "title":  "修改代码时同步维护注释",
+                      "markdown_heading":  "### [R8.1] 修改代码时同步维护注释"
+                  },
+                  {
+                      "id":  "R8.2",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  2,
+                      "title":  "文件头注释包含规定元数据",
+                      "markdown_heading":  "### [R8.2] 文件头注释包含规定元数据"
+                  },
+                  {
+                      "id":  "R8.3",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  3,
+                      "title":  "函数声明和定义处分别说明契约与实现",
+                      "markdown_heading":  "### [R8.3] 函数声明和定义处分别说明契约与实现"
+                  },
+                  {
+                      "id":  "R8.4",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  4,
+                      "title":  "全局变量必须有详细注释",
+                      "markdown_heading":  "### [R8.4] 全局变量必须有详细注释"
+                  },
+                  {
+                      "id":  "R8.5",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  5,
+                      "title":  "注释必须与目标代码相邻",
+                      "markdown_heading":  "### [R8.5] 注释必须与目标代码相邻"
+                  },
+                  {
+                      "id":  "R8.6",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  6,
+                      "title":  "有意贯穿 `case` 必须明确注释",
+                      "markdown_heading":  "### [R8.6] 有意贯穿 `case` 必须明确注释"
+                  },
+                  {
+                      "id":  "R8.7",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  7,
+                      "title":  "注释避免非标准缩写",
+                      "markdown_heading":  "### [R8.7] 注释避免非标准缩写"
+                  },
+                  {
+                      "id":  "R8.8",
+                      "level":  "rule",
+                      "chapter":  8,
+                      "number":  8,
+                      "title":  "项目内统一注释风格",
+                      "markdown_heading":  "### [R8.8] 项目内统一注释风格"
+                  },
+                  {
+                      "id":  "A8.1",
+                      "level":  "advice",
+                      "chapter":  8,
+                      "number":  1,
+                      "title":  "避免在表达式中间插入注释",
+                      "markdown_heading":  "### [A8.1] 避免在表达式中间插入注释"
+                  },
+                  {
+                      "id":  "A8.2",
+                      "level":  "advice",
+                      "chapter":  8,
+                      "number":  2,
+                      "title":  "选择维护团队能准确理解的注释语言",
+                      "markdown_heading":  "### [A8.2] 选择维护团队能准确理解的注释语言"
+                  },
+                  {
+                      "id":  "A8.3",
+                      "level":  "advice",
+                      "chapter":  8,
+                      "number":  3,
+                      "title":  "使用工具可识别的注释格式",
+                      "markdown_heading":  "### [A8.3] 使用工具可识别的注释格式"
+                  },
+                  {
+                      "id":  "R9.1",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  1,
+                      "title":  "每级缩进 4 个空格",
+                      "markdown_heading":  "### [R9.1] 每级缩进 4 个空格"
+                  },
+                  {
+                      "id":  "R9.2",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  2,
+                      "title":  "独立程序块和变量声明后加空行",
+                      "markdown_heading":  "### [R9.2] 独立程序块和变量声明后加空行"
+                  },
+                  {
+                      "id":  "R9.3",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  3,
+                      "title":  "过长语句必须合理换行",
+                      "markdown_heading":  "### [R9.3] 过长语句必须合理换行"
+                  },
+                  {
+                      "id":  "R9.4",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  4,
+                      "title":  "一行只写一条语句",
+                      "markdown_heading":  "### [R9.4] 一行只写一条语句"
+                  },
+                  {
+                      "id":  "R9.5",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  5,
+                      "title":  "控制关键字独占一行",
+                      "markdown_heading":  "### [R9.5] 控制关键字独占一行"
+                  },
+                  {
+                      "id":  "R9.6",
+                      "level":  "rule",
+                      "chapter":  9,
+                      "number":  6,
+                      "title":  "按操作符关系统一空格",
+                      "markdown_heading":  "### [R9.6] 按操作符关系统一空格"
+                  },
+                  {
+                      "id":  "A9.1",
+                      "level":  "advice",
+                      "chapter":  9,
+                      "number":  1,
+                      "title":  "注释符与注释正文间留一个空格",
+                      "markdown_heading":  "### [A9.1] 注释符与注释正文间留一个空格"
+                  },
+                  {
+                      "id":  "A9.2",
+                      "level":  "advice",
+                      "chapter":  9,
+                      "number":  2,
+                      "title":  "关系紧密的代码尽量相邻",
+                      "markdown_heading":  "### [A9.2] 关系紧密的代码尽量相邻"
+                  },
+                  {
+                      "id":  "R10.1",
+                      "level":  "rule",
+                      "chapter":  10,
+                      "number":  1,
+                      "title":  "表达式不得依赖未规定的求值顺序",
+                      "markdown_heading":  "### [R10.1] 表达式不得依赖未规定的求值顺序"
+                  },
+                  {
+                      "id":  "A10.1",
+                      "level":  "advice",
+                      "chapter":  10,
+                      "number":  1,
+                      "title":  "不把函数调用直接作为另一个函数的参数",
+                      "markdown_heading":  "### [A10.1] 不把函数调用直接作为另一个函数的参数"
+                  },
+                  {
+                      "id":  "A10.2",
+                      "level":  "advice",
+                      "chapter":  10,
+                      "number":  2,
+                      "title":  "赋值语句不放入条件或函数实参",
+                      "markdown_heading":  "### [A10.2] 赋值语句不放入条件或函数实参"
+                  },
+                  {
+                      "id":  "A10.3",
+                      "level":  "advice",
+                      "chapter":  10,
+                      "number":  3,
+                      "title":  "用括号明确操作顺序",
+                      "markdown_heading":  "### [A10.3] 用括号明确操作顺序"
+                  },
+                  {
+                      "id":  "A10.4",
+                      "level":  "advice",
+                      "chapter":  10,
+                      "number":  4,
+                      "title":  "赋值操作符不用于布尔表达式",
+                      "markdown_heading":  "### [A10.4] 赋值操作符不用于布尔表达式"
+                  },
+                  {
+                      "id":  "R11.1",
+                      "level":  "rule",
+                      "chapter":  11,
+                      "number":  1,
+                      "title":  "使用最高告警级别并清零告警",
+                      "markdown_heading":  "### [R11.1] 使用最高告警级别并清零告警"
+                  },
+                  {
+                      "id":  "R11.2",
+                      "level":  "rule",
+                      "chapter":  11,
+                      "number":  2,
+                      "title":  "项目统一构建和静态检查策略",
+                      "markdown_heading":  "### [R11.2] 项目统一构建和静态检查策略"
+                  },
+                  {
+                      "id":  "R11.3",
+                      "level":  "rule",
+                      "chapter":  11,
+                      "number":  3,
+                      "title":  "本地构建配置与持续集成一致",
+                      "markdown_heading":  "### [R11.3] 本地构建配置与持续集成一致"
+                  },
+                  {
+                      "id":  "R11.4",
+                      "level":  "rule",
+                      "chapter":  11,
+                      "number":  4,
+                      "title":  "使用版本控制并保持主干可构建",
+                      "markdown_heading":  "### [R11.4] 使用版本控制并保持主干可构建"
+                  },
+                  {
+                      "id":  "A11.1",
+                      "level":  "advice",
+                      "chapter":  11,
+                      "number":  1,
+                      "title":  "谨慎使用编辑器块复制",
+                      "markdown_heading":  "### [A11.1] 谨慎使用编辑器块复制"
+                  },
+                  {
+                      "id":  "P12.1",
+                      "level":  "principle",
+                      "chapter":  12,
+                      "number":  1,
+                      "title":  "模块边界清楚、低耦合、输入输出明确",
+                      "markdown_heading":  "### [P12.1] 模块边界清楚、低耦合、输入输出明确"
+                  },
+                  {
+                      "id":  "R12.1",
+                      "level":  "rule",
+                      "chapter":  12,
+                      "number":  1,
+                      "title":  "项目统一调测开关和打印函数",
+                      "markdown_heading":  "### [R12.1] 项目统一调测开关和打印函数"
+                  },
+                  {
+                      "id":  "R12.2",
+                      "level":  "rule",
+                      "chapter":  12,
+                      "number":  2,
+                      "title":  "项目统一调测日志规范",
+                      "markdown_heading":  "### [R12.2] 项目统一调测日志规范"
+                  },
+                  {
+                      "id":  "R12.3",
+                      "level":  "rule",
+                      "chapter":  12,
+                      "number":  3,
+                      "title":  "使用断言记录内部假设",
+                      "markdown_heading":  "### [R12.3] 使用断言记录内部假设"
+                  },
+                  {
+                      "id":  "R12.4",
+                      "level":  "rule",
+                      "chapter":  12,
+                      "number":  4,
+                      "title":  "不用断言检查运行时错误",
+                      "markdown_heading":  "### [R12.4] 不用断言检查运行时错误"
+                  },
+                  {
+                      "id":  "A12.1",
+                      "level":  "advice",
+                      "chapter":  12,
+                      "number":  1,
+                      "title":  "为故障注入准备方法和通道",
+                      "markdown_heading":  "### [A12.1] 为故障注入准备方法和通道"
+                  },
+                  {
+                      "id":  "P13.1",
+                      "level":  "principle",
+                      "chapter":  13,
+                      "number":  1,
+                      "title":  "验证所有用户输入",
+                      "markdown_heading":  "### [P13.1] 验证所有用户输入"
+                  },
+                  {
+                      "id":  "R13.1",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  1,
+                      "title":  "所有字符串必须以 NUL 结束",
+                      "markdown_heading":  "### [R13.1] 所有字符串必须以 NUL 结束"
+                  },
+                  {
+                      "id":  "R13.2",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  2,
+                      "title":  "不把边界不明字符串写入固定数组",
+                      "markdown_heading":  "### [R13.2] 不把边界不明字符串写入固定数组"
+                  },
+                  {
+                      "id":  "R13.3",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  3,
+                      "title":  "避免整数上溢和下溢",
+                      "markdown_heading":  "### [R13.3] 避免整数上溢和下溢"
+                  },
+                  {
+                      "id":  "R13.4",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  4,
+                      "title":  "避免符号转换错误",
+                      "markdown_heading":  "### [R13.4] 避免符号转换错误"
+                  },
+                  {
+                      "id":  "R13.5",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  5,
+                      "title":  "避免窄化截断",
+                      "markdown_heading":  "### [R13.5] 避免窄化截断"
+                  },
+                  {
+                      "id":  "R13.6",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  6,
+                      "title":  "格式说明符必须与参数匹配",
+                      "markdown_heading":  "### [R13.6] 格式说明符必须与参数匹配"
+                  },
+                  {
+                      "id":  "R13.7",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  7,
+                      "title":  "用户输入不得成为格式字符串",
+                      "markdown_heading":  "### [R13.7] 用户输入不得成为格式字符串"
+                  },
+                  {
+                      "id":  "R13.8",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  8,
+                      "title":  "不用 `strlen` 计算二进制数据长度",
+                      "markdown_heading":  "### [R13.8] 不用 `strlen` 计算二进制数据长度"
+                  },
+                  {
+                      "id":  "R13.9",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  9,
+                      "title":  "字符 I/O 返回值用 `int` 接收",
+                      "markdown_heading":  "### [R13.9] 字符 I/O 返回值用 `int` 接收"
+                  },
+                  {
+                      "id":  "R13.10",
+                      "level":  "rule",
+                      "chapter":  13,
+                      "number":  10,
+                      "title":  "防止命令注入",
+                      "markdown_heading":  "### [R13.10] 防止命令注入"
+                  },
+                  {
+                      "id":  "R14.1",
+                      "level":  "rule",
+                      "chapter":  14,
+                      "number":  1,
+                      "title":  "与实现同步或先于实现编写单元测试",
+                      "markdown_heading":  "### [R14.1] 与实现同步或先于实现编写单元测试"
+                  },
+                  {
+                      "id":  "A14.1",
+                      "level":  "advice",
+                      "chapter":  14,
+                      "number":  1,
+                      "title":  "测试单元行为而非实现细节",
+                      "markdown_heading":  "### [A14.1] 测试单元行为而非实现细节"
+                  },
+                  {
+                      "id":  "R15.1",
+                      "level":  "rule",
+                      "chapter":  15,
+                      "number":  1,
+                      "title":  "不修改标准库或平台保留标识符",
+                      "markdown_heading":  "### [R15.1] 不修改标准库或平台保留标识符"
+                  },
+                  {
+                      "id":  "A15.1",
+                      "level":  "advice",
+                      "chapter":  15,
+                      "number":  1,
+                      "title":  "优先标准、低平台耦合的语句和类型",
+                      "markdown_heading":  "### [A15.1] 优先标准、低平台耦合的语句和类型"
+                  },
+                  {
+                      "id":  "A15.2",
+                      "level":  "advice",
+                      "chapter":  15,
+                      "number":  2,
+                      "title":  "除特殊需求外避免嵌入式汇编",
+                      "markdown_heading":  "### [A15.2] 除特殊需求外避免嵌入式汇编"
+                  }
+              ]
+}
